@@ -87,7 +87,7 @@ jobs:
             org.opencontainers.image.description=Rust-based web service for extracting CrossFit 2.0 Rzeszów class timetables. Release notes: https://github.com/${{ github.repository }}/releases/tag/v${{ needs.release.outputs.new_release_version }}
 
       - name: Build and push Docker image
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           push: ${{ github.event.inputs.dry_run != 'true' }}
